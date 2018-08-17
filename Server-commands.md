@@ -1,3 +1,12 @@
+## Helpful documentation
+
+* [Initial Server Setup with Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04)
+* [How To Install and Use Docker on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
+* [cm2network/squad - Docker Hub](https://hub.docker.com/r/cm2network/squad/)
+* [Server Configuration - Official Squad Wiki](https://squad.gamepedia.com/Server_Configuration)
+* [Basic Linux Commands for Beginners](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
+* [The Beginner’s Guide to Nano, the Linux Command-Line Text Editor](https://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/)
+
 ## Users
 
 ### Setting up a user
