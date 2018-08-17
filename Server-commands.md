@@ -87,9 +87,13 @@ docker exec -u 0 -it squad-dedicated bash
 /home/steam/squad-dedicated/Squad/ServerConfig
 ```
 
+To access this directory, first ensure you have accessed the Docker container itself, then run:
+
 ```
 cd /home/steam/squad-dedicated/Squad/ServerConfig
 ```
+
+You can list the files here with `ls -la`.
 
 ## Firewall
 
