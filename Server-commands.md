@@ -1,17 +1,20 @@
+```
 mkdir ~/.ssh
 nano ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
+```
 
 ## Users
 
 ### Setting up a user
 
+```
 id -nG
 sudo adduser tacticool
 sudo usermod -aG sudo tacticool
 docker ps
 su - tacticool
-
+```
 
 ## Docker
 
