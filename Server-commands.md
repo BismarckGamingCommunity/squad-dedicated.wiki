@@ -15,6 +15,19 @@ Add the user to the Docker group:
 sudo usermod -aG docker exampleuser
 ```
 
+Add their SSH public key to the `authorized_keys`:
+
+```
+mkdir ~/.ssh
+nano ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+nano ~/.ssh/authorized_keys
+```
+
+Copy the `ida_rsa.pub` (public key) into the file and write out with Ctrl+X and save.
+
+Verify the user can connect with SSH.
+
 ### Become the root user
 
 ```
