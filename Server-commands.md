@@ -1,26 +1,31 @@
-```
-mkdir ~/.ssh
-nano ~/.ssh/authorized_keys
-chmod 600 ~/.ssh/authorized_keys
-```
-
 ## Users
 
 ### Setting up a user
 
+Create the user and them to the `sudo` group:
+
 ```
-id -nG
-sudo adduser tacticool
-sudo usermod -aG sudo tacticool
-docker ps
-su - tacticool
+sudo adduser exampleuser
+sudo usermod -aG sudo exampleuser
+```
+
+Add the user to the Docker group:
+
+```
+sudo usermod -aG docker exampleuser
+```
+
+### Become the root user
+
+```
+su - exampleuser
 ```
 
 ## Docker
 
 ### Installation
 
-Download Docker:
+Download and install Docker:
 
 ```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
@@ -33,8 +38,20 @@ sudo apt-get install apt-transport-https
 lsb_release -a
 sudo apt-get install -y docker-ce
 sudo systemctl status docker
+```
+
+Add your user to the Docker group:
+
+```
 sudo usermod -aG docker ${USER}
 su - ${USER}
+```
+
+Verify you're in the group by running `id -nG`.
+
+Now start the server and verify it's running:
+
+```
 docker run -d --net=host --name=squad-dedicated cm2network/squad
 docker status
 ```
